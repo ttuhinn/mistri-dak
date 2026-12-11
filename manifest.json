@@ -1,0 +1,12 @@
+{
+  "name": "Mistri Dak",
+  "short_name": "Mistri Dak",
+  "description": "Your roadside partner. Find a verified mechanic nearby.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#142D4E",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
